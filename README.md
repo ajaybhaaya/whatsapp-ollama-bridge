@@ -143,7 +143,7 @@ ollama list
 
 ### Step 2: Navigate to Project Directory
 ```powershell
-cd C:\Users\ajays\.gemini\antigravity\scratch\whatsapp-ollama-bridge
+cd whatsapp-ollama-bridge
 ```
 
 ### Step 3: Install Dependencies
