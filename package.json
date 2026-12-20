@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-ollama-bridge",
+  "version": "1.0.0",
+  "description": "Production-grade, persistent WhatsApp-to-Ollama Bridge bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-bridge.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.34.8",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "ollama": {
+    "baseUrl": "http://127.0.0.1:11434",
+    "activeModel": "qwen/qwen-2.5-coder-32b-instruct",
+    "activeProvider": "openrouter",
+    "timeoutMs": 180000,
+    "keepAlive": "30m"
+  },
+  "bot": {
+    "systemPrompt": "You are a concise, helpful, and highly capable personal AI assistant on WhatsApp.\n- Format responses specifically for WhatsApp: use single *bold* for emphasis, _italic_ sparingly, and bullet points (-) for lists.\n- Do NOT use markdown headers (###), markdown tables, or LaTeX ($).\n- Provide clear, direct, and actionable answers without unnecessary conversational fluff.",
+    "typingIndicator": true,
+    "maxHistoryLength": 20,
+    "adminJid": "916304503726@c.us",
+    "adminLid": "91603146416352@lid",
+    "adminPhoneNumber": "916304503726",
+    "autoShutdownHours": 8
+  }
+}
